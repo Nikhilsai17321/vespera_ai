@@ -6,6 +6,8 @@
     "dev": "npm --prefix client run dev",
     "dev:client": "npm --prefix client run dev",
     "dev:server": "node server/src/server.js",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
     "start:server": "node server/src/server.js",
     "start:client": "npm --prefix client start",
     "test:server": "node server/test_api.js"
